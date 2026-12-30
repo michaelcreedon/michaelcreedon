@@ -1,16 +1,21 @@
-## Hi there 👋
+# Michael Creedon
 
-<!--
-**michaelcreedon/michaelcreedon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a high school senior from Syracuse, NY, interested in
+electrical engineering and computer architecture.
 
-Here are some ideas to get you started:
+### Current Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Designing and simulating an 8-bit CPU in Verilog.
+
+### Previous Work
+
+- Wave energy converter research at SUNY Oswego.
+- VEX robotics design and programming.
+
+### Languages & Tools
+
+C++ · Python · Arduino · Git
+
+### Currently Learning
+
+Verilog · FPGA Development · Computer Architecture
